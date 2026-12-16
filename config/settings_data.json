@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "current": {
     "defaultLogo": "shopify://shop_images/Cool_Mom_Sprinkles_Logo_No_Brackground.png",
@@ -45,7 +54,7 @@
     "recentlyBoughtCollection": "halloween",
     "recentlyBoughtNamesList": "Melissa J,Stephanie C,Sharon E,Michelle N,Sarah F,Jennifer Y,Nicole S,Elizabeth G,John K,Patricia M,Anthony E,Jessica T,Donna F,Sandra M,Daniel N,William L,Rachel S,Amy R,Tammy H,Sandra A,Melissa J,Rebecca B,Mary L,Heather L,Rachel M,Susan N,Terry P,Christopher P,Laura R,Angela L,Edward E,Amy H,Jerry R,Brenda G,Susan H,Tracy B,Jessica H,Melissa V,Jeffrey C,Kathy F,Dawn S,Christina E,Joseph K,Matthew A,Donna E,Jessica T,Julie C,Kimberly B,Kimberly W,Christina C,Pamela W,Christina F,Emily J,Christine D,Tracy E,Eric E,Kelly A,Jennifer S,Angela N,Karen V,Patricia L,Teresa H,Richard M,Charles E,Ronald F,Roger T,Tammy D,James H,Timothy F,Heather M,Andrew T,Mary D,Patricia P,Sharon V,Sarah J,Kenneth I,Pamela O,Lisa A,Rachel V,Stephen G,Lisa L,Angela E,Michelle K,Stephanie O,Amy P,Cynthia I,David M,Gary S,Kelly C,Elizabeth L,Sarah V,Laura K,Angela P,Lisa M,Christine W,Kelly S,Kevin J,Sharon M,Larry L,Robert T,Melissa S,Michelle H,Rachel I,Elizabeth Y,Steven D,Nicole P,Teresa C,Mark S,Karen M,Jennifer F,Lisa B,Laura T,Amanda R,Cynthia G,Rebecca I,Kimberly Y,Susan S,Pamela G,Lisa D,Michael W,Dawn M,Karen G,Donna T,Laura H,Stephanie M,Teresa A,Frank M,Brian R,Amy B,Nicole G,Patrick C,Mary A,Heather K,Paul D,Julie G,Amanda N,Amanda W,Megan R,Kathy D,Brenda Z,Rebecca F,Julie R,Cynthia T",
     "reviewApp": "booster",
-    "freeShippingAmount": "35",
+    "freeShippingAmount": "100",
     "messenger": true,
     "messengerID": "103837814424675",
     "messengerColor": "#f07290",
@@ -246,7 +255,7 @@
               "horizontalAlignment": "start",
               "verticalAlignment": "middle",
               "heading": "",
-              "text": "<p>Designed and developed by <a href=\"https://boostertheme.com/\" target=\"_blank\">BoosterTheme\u2122</a></p>"
+              "text": "<p>Designed and developed by <a href=\"https://boostertheme.com/\" target=\"_blank\">BoosterTheme™</a></p>"
             }
           }
         },
@@ -301,7 +310,7 @@
               "enabled": true,
               "enabledMobile": false,
               "align": "center",
-              "messages": "<p>\u2764 Trusted by over 50,000 Customers</p>"
+              "messages": "<p>❤ Trusted by over 50,000 Customers</p>"
             }
           },
           "6d052772-9fe5-4a0e-9271-8e972e6803bf": {
@@ -310,7 +319,7 @@
               "enabled": true,
               "enabledMobile": false,
               "align": "center",
-              "messages": "<p>\u2764 Family Owned & Operated</p>"
+              "messages": "<p>❤ Family Owned & Operated</p>"
             }
           },
           "077a0e63-64c9-4263-84e9-25da9a3f9f4f": {
@@ -319,7 +328,7 @@
               "enabled": true,
               "enabledMobile": false,
               "align": "center",
-              "messages": "<p>\u2764 Free Shipping Orders $100+</p>"
+              "messages": "<p>❤ Free Shipping Orders $100+</p>"
             }
           }
         },
@@ -438,7 +447,7 @@
         "type": "shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b",
         "disabled": true,
         "settings": {
-          "greeting_message": "Hi there \ud83d\udc4b I'm Kathy \ud83d\udc69\ud83c\udffb\u200d\ud83e\uddb3 Here to help you make the cutest treats on the block! I normally respond within 24 hours \ud83d\ude4f",
+          "greeting_message": "Hi there 👋 I'm Kathy 👩🏻‍🦳 Here to help you make the cutest treats on the block! I normally respond within 24 hours 🙏",
           "button_color": "#f07290",
           "button_icon": "chat_bubble",
           "button_text": "chat_with_us",

@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "ade00183-4479-4bb5-b59d-f3255a046a7b": {
@@ -7,20 +16,20 @@
           "type": "logoListLogo",
           "settings": {
             "logo": "",
-            "logoLink": "https://www.amazon.com/coolmomsprinkles",
             "logo_asset": "logo-amazon.png",
             "background_asset": "as-seen-on-amazon-bg.png",
-            "buttonText": "SHOP AMAZON"
+            "buttonText": "SHOP AMAZON",
+            "logoLink": "https://www.amazon.com/coolmomsprinkles"
           }
         },
         "d4203a0c-0b4e-4886-a86c-e860e5aa9374": {
           "type": "logoListLogo",
           "settings": {
             "logo": "",
-            "logoLink": "https://www.etsy.com/shop/CoolMomSprinkles",
             "logo_asset": "logo-etsy.png",
             "background_asset": "as-seen-on-etsy-bg.png",
-            "buttonText": "SHOP ETSY"
+            "buttonText": "SHOP ETSY",
+            "logoLink": "https://www.etsy.com/shop/CoolMomSprinkles"
           }
         }
       },
@@ -29,31 +38,8 @@
         "d4203a0c-0b4e-4886-a86c-e860e5aa9374"
       ],
       "settings": {
-        "custom_id": "",
-        "displayFor": "display--both",
-        "layout": "default",
-        "nomargin": false,
-        "scopedCSS": "",
-        "height": 600,
-        "padding": 0,
-        "lineMargin": 12,
-        "backgroundColor": "#ffffff",
-        "backgroundPosition": "middle",
-        "backgroundFilter": "none",
-        "backdropIntensity": 50,
-        "parallax": false,
-        "backgroundPattern": false,
-        "overlayOpacity": 0,
-        "overlayColor": "#000000",
-        "horizontalAlignment": "center",
-        "verticalAlignment": "middle",
         "heading": "As seen on",
-        "headingColor": "rgba(0,0,0,0)",
-        "subheading": "",
-        "subheadingColor": "rgba(0,0,0,0)",
-        "subheadingPosition": "above",
-        "headingAlignment": "center",
-        "hover": "opacitybw"
+        "backgroundColor": "#ffffff"
       }
     },
     "d2cf3c0b-ebed-43bf-a37a-55b9af30eac4": {
@@ -63,7 +49,7 @@
           "type": "title",
           "settings": {
             "fullWidth": true,
-            "content": "Hi, I\u2019m Kathy!",
+            "content": "Hi, I’m Kathy!",
             "textColor": "#261514",
             "fontFamily": "title",
             "fontSize": "medium"
@@ -74,7 +60,7 @@
           "settings": {
             "fullWidth": true,
             "maxBWidth": 100,
-            "content": "<p>I\u2019ve been creating sprinkle mixes for over 15 years. I\u2019m a regular mom/grandma who wants to help other regular moms create cute things for their kids \u2014 without spending a ton of money.\u00a0</p><p>I started Cool Mom Sprinkles to encourage and uplift you to create cute treats that look fantastic and leave you feeling good.\u00a0</p><p>Every single sprinkle is hand mixed and packaged with love. You can use them to turn ordinary desserts into something special \u2014 with confidence and ease.</p><p>As moms, we want everything to be perfect for our families \u2014 because we love them\u2026</p><p>But when you scroll on Pinterest to bake the <em>picture perfect dessert</em>, you have to sort through recipes that take too much time and money to recreate \u2014 that can sometimes leave you feeling inadequate.</p><p>I don\u2019t want anyone to <em>ever</em> feel like they can\u2019t make something cute because it\u2019s not insta-worthy, it\u2019s too expensive, or it\u2019s too complicated. That\u2019s why I created a go-to tool and secret weapon for bakers everywhere \u2013 Cool Mom Sprinkles.\u00a0</p><p>Here at Cool Mom Sprinkles, our goal is to empower moms and bakers everywhere to be able to whip up something simple and make it wonderful \u2013 without spending the whole day in the kitchen.</p><p>Because when you can make something special in a matter of minutes, you can spend the rest of the day doing the things that matter the most.</p>",
+            "content": "<p>I’ve been creating sprinkle mixes for over 15 years. I’m a regular mom/grandma who wants to help other regular moms create cute things for their kids — without spending a ton of money. </p><p>I started Cool Mom Sprinkles to encourage and uplift you to create cute treats that look fantastic and leave you feeling good. </p><p>Every single sprinkle is hand mixed and packaged with love. You can use them to turn ordinary desserts into something special — with confidence and ease.</p><p>As moms, we want everything to be perfect for our families — because we love them…</p><p>But when you scroll on Pinterest to bake the <em>picture perfect dessert</em>, you have to sort through recipes that take too much time and money to recreate — that can sometimes leave you feeling inadequate.</p><p>I don’t want anyone to <em>ever</em> feel like they can’t make something cute because it’s not insta-worthy, it’s too expensive, or it’s too complicated. That’s why I created a go-to tool and secret weapon for bakers everywhere – Cool Mom Sprinkles. </p><p>Here at Cool Mom Sprinkles, our goal is to empower moms and bakers everywhere to be able to whip up something simple and make it wonderful – without spending the whole day in the kitchen.</p><p>Because when you can make something special in a matter of minutes, you can spend the rest of the day doing the things that matter the most.</p>",
             "detectLists": true,
             "textColor": "#000000",
             "fontFamily": "base",
@@ -107,6 +93,8 @@
       ],
       "settings": {
         "custom_id": "",
+        "imageMask": "star",
+        "subheading": "OUR STORY",
         "displayFor": "display--both",
         "layout": "default",
         "nomargin": true,
@@ -130,9 +118,7 @@
         "image": "shopify://shop_images/Kathy_Image.png",
         "image_url": "",
         "imageOverlayOpacity": 0,
-        "imageOverlayColor": "#000000",
-        "imageMask": "star",
-        "subheading": "OUR STORY"
+        "imageOverlayColor": "#000000"
       }
     },
     "recipes-inspiration": {
@@ -256,6 +242,11 @@
       ],
       "settings": {
         "custom_id": "",
+        "enable_split_layout": true,
+        "image_right": false,
+        "imagePosition": "left",
+        "contentBackgroundColor": "#FAF0F2",
+        "image_asset": "cta-birthday-sprinkles.jpg",
         "displayFor": "display--both",
         "layout": "default",
         "nomargin": false,
@@ -281,12 +272,7 @@
         "subheading": "",
         "subheadingColor": "rgba(0,0,0,0)",
         "subheadingPosition": "above",
-        "headingAlignment": "center",
-        "imagePosition": "left",
-        "contentBackgroundColor": "#FAF0F2",
-        "enable_split_layout": true,
-        "image_right": false,
-        "image_asset": "cta-birthday-sprinkles.jpg"
+        "headingAlignment": "center"
       }
     },
     "e50b68a3-a4e1-4ef1-83a2-b976691b8fb0": {
@@ -318,13 +304,13 @@
         "moms_button"
       ],
       "settings": {
+        "enable_split_layout": true,
+        "image_right": false,
         "imagePosition": "left",
         "contentBackgroundColor": "#FAF0F2",
         "image_asset": "cta-sprinkles-by-moms.jpg",
         "heading": "Sprinkles made by moms, for moms",
-        "subheading": "SPRINKLE YOU WITH LOVE",
-        "enable_split_layout": true,
-        "image_right": false
+        "subheading": "SPRINKLE YOU WITH LOVE"
       }
     },
     "00df7fca-0d92-474f-b509-d0ad30a94506": {
@@ -363,8 +349,8 @@
       ],
       "settings": {
         "backgroundColor": "#FAF0F2",
-        "heading": "Sprinkle bestsellers",
         "subheading": "THE CROWD-PLEASERS",
+        "heading": "Sprinkle bestsellers",
         "showMore": true,
         "showMoreText": "VIEW ALL PRODUCTS",
         "showMoreUrl": "/collections/all"
@@ -399,44 +385,36 @@
     },
     "categories-moments": {
       "type": "categories-moments",
-      "settings": {
-        "eyebrow": "SHOP BY CATEGORY",
-        "title": "A mix for every moment",
-        "button_text": "VIEW ALL COLLECTIONS",
-        "button_link": "/collections",
-        "bg_color": "#ffffff",
-        "title_color": "#261514"
-      },
       "blocks": {
         "cat_card_1": {
           "type": "category",
           "settings": {
-            "title": "Patriotic Sprinkles",
             "collection": "patriotic",
+            "title": "Patriotic Sprinkles",
             "link": "/collections/patriotic"
           }
         },
         "cat_card_2": {
           "type": "category",
           "settings": {
-            "title": "St.Patrick\u2019s Day Sprinkles",
             "collection": "st-patricks-day",
+            "title": "St.Patrick’s Day Sprinkles",
             "link": "/collections/st-patricks-day"
           }
         },
         "cat_card_3": {
           "type": "category",
           "settings": {
-            "title": "Easter Sprinkles",
             "collection": "easter",
+            "title": "Easter Sprinkles",
             "link": "/collections/easter"
           }
         },
         "cat_card_4": {
           "type": "category",
           "settings": {
-            "title": "Mother\u2019s day Sprinkles",
             "collection": "mothers-day",
+            "title": "Mother’s day Sprinkles",
             "link": "/collections/mothers-day"
           }
         }
@@ -446,7 +424,15 @@
         "cat_card_2",
         "cat_card_3",
         "cat_card_4"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "SHOP BY CATEGORY",
+        "title": "A mix for every moment",
+        "button_text": "VIEW ALL COLLECTIONS",
+        "button_link": "/collections",
+        "bg_color": "#ffffff",
+        "title_color": "#261514"
+      }
     },
     "family-moments": {
       "type": "family-moments",
@@ -492,10 +478,10 @@
       ],
       "settings": {
         "content_type": "product",
-        "heading": "Rainbow Sprinkles",
-        "subheading": "",
-        "heading_alignment": "center",
         "backgroundColor": "#ffffff",
+        "subheading": "",
+        "heading": "Rainbow Sprinkles",
+        "heading_alignment": "center",
         "showMore": false
       }
     },
@@ -561,6 +547,11 @@
       ],
       "settings": {
         "custom_id": "",
+        "enable_split_layout": true,
+        "image_right": true,
+        "imagePosition": "right",
+        "contentBackgroundColor": "#FAF0F2",
+        "image_asset": "cta-anniversary-sprinkles.jpg",
         "displayFor": "display--both",
         "layout": "default",
         "nomargin": false,
@@ -586,12 +577,7 @@
         "subheading": "",
         "subheadingColor": "rgba(0,0,0,0)",
         "subheadingPosition": "above",
-        "headingAlignment": "center",
-        "imagePosition": "right",
-        "contentBackgroundColor": "#FAF0F2",
-        "image_asset": "cta-anniversary-sprinkles.jpg",
-        "enable_split_layout": true,
-        "image_right": true
+        "headingAlignment": "center"
       }
     },
     "superhero-sprinkles": {
@@ -630,10 +616,46 @@
       ],
       "settings": {
         "content_type": "product",
-        "heading": "Superhero Sprinkles",
-        "subheading": "",
-        "heading_alignment": "center",
         "backgroundColor": "#ffffff",
+        "subheading": "",
+        "heading": "Superhero Sprinkles",
+        "heading_alignment": "center",
+        "showMore": false
+      }
+    },
+    "edible-glitter": {
+      "type": "section__featured-collections",
+      "settings": {
+        "content_type": "product",
+        "collection": "edible-glitters",
+        "backgroundColor": "#ffffff",
+        "subheading": "",
+        "heading": "Edible Glitter",
+        "heading_alignment": "center",
+        "showMore": false
+      }
+    },
+    "straws": {
+      "type": "section__featured-collections",
+      "settings": {
+        "content_type": "product",
+        "collection": "straws",
+        "backgroundColor": "#ffffff",
+        "subheading": "",
+        "heading": "Straws",
+        "heading_alignment": "center",
+        "showMore": false
+      }
+    },
+    "baking-liners": {
+      "type": "section__featured-collections",
+      "settings": {
+        "content_type": "product",
+        "collection": "baking-liners",
+        "backgroundColor": "#ffffff",
+        "subheading": "",
+        "heading": "Baking Liners",
+        "heading_alignment": "center",
         "showMore": false
       }
     },
@@ -668,6 +690,9 @@
     "rainbow-sprinkles",
     "anniversary-sprinkles",
     "superhero-sprinkles",
+    "edible-glitter",
+    "straws",
+    "baking-liners",
     "e50b68a3-a4e1-4ef1-83a2-b976691b8fb0",
     "ade00183-4479-4bb5-b59d-f3255a046a7b",
     "banner-real-ingredients"
