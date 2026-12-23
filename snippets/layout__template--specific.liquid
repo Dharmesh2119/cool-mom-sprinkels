@@ -409,34 +409,41 @@ body[class*="terms"] .section__page h2 {
 }
 </style>
 
-{% if request.page_type == 'policy' %}
 <script>
   (function () {
-    var body = document.querySelector('.shopify-policy__body');
-    if (!body) return;
+    function cleanPolicyPlaceholders() {
+      var body = document.querySelector('.shopify-policy__body');
+      if (!body) return;
 
-    var placeholderRe = /\[(?:[A-Z0-9][A-Z0-9\s,.:;\/'\-()]*[A-Z0-9])\]/g;
+      var placeholderRe = /\[(?:[A-Z0-9][A-Z0-9\s,.:;\/'"\-()&]*[A-Z0-9]|(?:Insert|Add|Modify|Modifications|Specify|Include|Link|Enter|Describe|Select|Delete|Update|Note|Your|Optional|Example)[^\]]*)\]/g;
 
-    var walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, null, false);
-    var nodes = [];
-    while (walker.nextNode()) nodes.push(walker.currentNode);
+      var walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, null, false);
+      var nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
 
-    nodes.forEach(function (node) {
-      if (placeholderRe.test(node.nodeValue)) {
-        node.nodeValue = node.nodeValue
-          .replace(placeholderRe, '')
-          .replace(/\s{2,}/g, ' ')
-          .replace(/\s+([.,;:])/g, '$1')
-          .trim();
-      }
-    });
+      nodes.forEach(function (node) {
+        if (placeholderRe.test(node.nodeValue)) {
+          placeholderRe.lastIndex = 0;
+          node.nodeValue = node.nodeValue
+            .replace(placeholderRe, '')
+            .replace(/\s{2,}/g, ' ')
+            .replace(/\s+([.,;:])/g, '$1')
+            .trim();
+        }
+      });
 
-    body.querySelectorAll('p, li, em, i, span').forEach(function (el) {
-      var text = el.textContent.replace(/\u00a0/g, ' ').trim();
-      if (!text || (el.tagName === 'LI' && /:\s*$/.test(text))) {
-        el.remove();
-      }
-    });
+      body.querySelectorAll('p, li, em, i, span').forEach(function (el) {
+        var text = el.textContent.replace(/\u00a0/g, ' ').trim();
+        if (!text || (el.tagName === 'LI' && /:\s*$/.test(text))) {
+          el.remove();
+        }
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', cleanPolicyPlaceholders);
+    } else {
+      cleanPolicyPlaceholders();
+    }
   })();
 </script>
-{% endif %}
