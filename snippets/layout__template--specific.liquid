@@ -437,6 +437,14 @@ body[class*="terms"] .section__page h2 {
           if (!rest) el.remove();
         }
       });
+
+      // Remove headings left with no content before the next heading or end of container
+      Array.prototype.slice.call(container.querySelectorAll('h2, h3, h4')).reverse().forEach(function (h) {
+        var next = h.nextElementSibling;
+        if (!next || /^H[1-6]$/.test(next.tagName)) {
+          h.remove();
+        }
+      });
     }
 
     if (document.readyState === 'loading') {
