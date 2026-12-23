@@ -18,8 +18,18 @@
             "logo": "",
             "logo_asset": "logo-amazon.png",
             "background_asset": "as-seen-on-amazon-bg.png",
-            "buttonText": "SHOP AMAZON",
+            "buttonText": "BUY ON AMAZON",
             "logoLink": "https://www.amazon.com/coolmomsprinkles"
+          }
+        },
+        "walmart_card": {
+          "type": "logoListLogo",
+          "settings": {
+            "logo": "",
+            "logo_asset": "logo-walmart.svg",
+            "background_asset": "as-seen-on-amazon-bg.png",
+            "buttonText": "BUY ON WALMART",
+            "logoLink": "https://www.walmart.com/search?q=Cool+Mom+Sprinkles"
           }
         },
         "d4203a0c-0b4e-4886-a86c-e860e5aa9374": {
@@ -28,13 +38,14 @@
             "logo": "",
             "logo_asset": "logo-etsy.png",
             "background_asset": "as-seen-on-etsy-bg.png",
-            "buttonText": "SHOP ETSY",
+            "buttonText": "BUY ON ETSY",
             "logoLink": "https://www.etsy.com/shop/CoolMomSprinkles"
           }
         }
       },
       "block_order": [
         "ed021856-207d-41de-876e-e372c383993a",
+        "walmart_card",
         "d4203a0c-0b4e-4886-a86c-e860e5aa9374"
       ],
       "settings": {

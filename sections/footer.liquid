@@ -648,14 +648,16 @@
             {% for link in more_links %}
               {% assign link_url = link.url %}
               {% assign link_title_clean = link.title | strip | downcase %}
-              {% if link_title_clean contains 'shipping' and link_url == blank or link_url == '#' %}
-                {% assign link_url = '/pages/shipping-returns' %}
-              {% elsif link_title_clean contains 'wholesale' and link_url == blank or link_url == '#' %}
-                {% assign link_url = '/pages/wholesale-1' %}
-              {% elsif link_title_clean contains 'privacy' and link_url == blank or link_url == '#' %}
-                {% assign link_url = '/policies/privacy-policy' %}
-              {% elsif link_title_clean contains 'terms' and link_url == blank or link_url == '#' %}
-                {% assign link_url = '/policies/terms-of-service' %}
+              {% if link_url == blank or link_url == '#' %}
+                {% if link_title_clean contains 'shipping' %}
+                  {% assign link_url = '/pages/shipping-returns' %}
+                {% elsif link_title_clean contains 'wholesale' %}
+                  {% assign link_url = '/pages/wholesale-1' %}
+                {% elsif link_title_clean contains 'privacy' %}
+                  {% assign link_url = '/policies/privacy-policy' %}
+                {% elsif link_title_clean contains 'terms' %}
+                  {% assign link_url = '/policies/terms-of-service' %}
+                {% endif %}
               {% endif %}
               <li class="cm-footer__nav-item">
                 <a href="{{ link_url }}" class="cm-footer__link">{{ link.title }}</a>

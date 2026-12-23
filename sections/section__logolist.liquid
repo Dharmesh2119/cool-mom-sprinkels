@@ -40,7 +40,7 @@
 
   .cm-as-seen-on--{{ section.id }} .cm-as-seen-on__grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat({{ section.blocks.size | at_least: 1 | at_most: 3 }}, 1fr);
     gap: 24px;
     width: 100%;
     box-sizing: border-box;
@@ -257,21 +257,7 @@
           {%- assign bg_src = block.settings.backgroundImage | image_url: width: 1240 -%}
         {%- endif -%}
 
-        {%- comment -%} Automatic defaults if not set in block {%- endcomment -%}
-        {%- if card_link contains 'amazon' or forloop.index == 1 -%}
-          {%- if logo_src == blank -%}
-            {%- assign logo_src = 'logo-amazon.png' | asset_url -%}
-            {%- assign logo_alt = 'Amazon' -%}
-          {%- endif -%}
-          {%- if bg_src == blank -%}
-            {%- assign bg_src = 'as-seen-on-amazon-bg.png' | asset_url -%}
-          {%- endif -%}
-          {%- if button_text == blank -%}
-            {%- assign button_text = 'SHOP AMAZON' -%}
-          {%- endif -%}
-        {%- endif -%}
-
-        {%- if card_link contains 'etsy' or forloop.index == 2 -%}
+        {%- if card_link contains 'etsy' -%}
           {%- if logo_src == blank -%}
             {%- assign logo_src = 'logo-etsy.png' | asset_url -%}
             {%- assign logo_alt = 'Etsy' -%}
@@ -281,6 +267,28 @@
           {%- endif -%}
           {%- if button_text == blank -%}
             {%- assign button_text = 'SHOP ETSY' -%}
+          {%- endif -%}
+        {%- elsif card_link contains 'walmart' -%}
+          {%- if logo_src == blank -%}
+            {%- assign logo_src = 'logo-walmart.svg' | asset_url -%}
+            {%- assign logo_alt = 'Walmart' -%}
+          {%- endif -%}
+          {%- if bg_src == blank -%}
+            {%- assign bg_src = 'as-seen-on-amazon-bg.png' | asset_url -%}
+          {%- endif -%}
+          {%- if button_text == blank -%}
+            {%- assign button_text = 'BUY ON WALMART' -%}
+          {%- endif -%}
+        {%- elsif card_link contains 'amazon' or forloop.index == 1 -%}
+          {%- if logo_src == blank -%}
+            {%- assign logo_src = 'logo-amazon.png' | asset_url -%}
+            {%- assign logo_alt = 'Amazon' -%}
+          {%- endif -%}
+          {%- if bg_src == blank -%}
+            {%- assign bg_src = 'as-seen-on-amazon-bg.png' | asset_url -%}
+          {%- endif -%}
+          {%- if button_text == blank -%}
+            {%- assign button_text = 'BUY ON AMAZON' -%}
           {%- endif -%}
         {%- endif -%}
 
@@ -295,7 +303,12 @@
           <div class="cm-as-seen-on__card-overlay"></div>
           <div class="cm-as-seen-on__card-content">
             <div class="cm-as-seen-on__logo-wrap">
-              {%- if logo_src != blank -%}
+              {%- if card_link contains 'walmart' and logo_src != blank -%}
+                <span style="display:inline-flex;align-items:center;gap:8px;font-family:'Inter',sans-serif;font-size:26px;font-weight:700;color:#0071CE;letter-spacing:-0.5px;">
+                  Walmart
+                  <img src="{{ logo_src }}" alt="{{ logo_alt }}" class="cm-as-seen-on__logo" style="max-height:28px;width:28px;" loading="lazy">
+                </span>
+              {%- elsif logo_src != blank -%}
                 <img src="{{ logo_src }}" alt="{{ logo_alt }}" class="cm-as-seen-on__logo" loading="lazy">
               {%- endif -%}
             </div>

@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "breadcrumbs": {
@@ -240,6 +249,11 @@
       ],
       "settings": {
         "custom_id": "",
+        "enable_split_layout": true,
+        "image_right": false,
+        "imagePosition": "left",
+        "contentBackgroundColor": "#FAF0F2",
+        "image_asset": "why-it-works-cake.jpg",
         "displayFor": "display--both",
         "layout": "default",
         "nomargin": true,
@@ -265,12 +279,7 @@
         "subheading": "WHY IT WORKS",
         "subheadingColor": "rgba(0,0,0,0)",
         "subheadingPosition": "above",
-        "headingAlignment": "center",
-        "imagePosition": "left",
-        "contentBackgroundColor": "#FAF0F2",
-        "enable_split_layout": true,
-        "image_right": false,
-        "image_asset": "why-it-works-cake.jpg"
+        "headingAlignment": "center"
       }
     },
     "three-easy-ways": {
@@ -315,6 +324,39 @@
         "heading": "Use it on what you already bake."
       }
     },
+    "as-seen-on": {
+      "type": "section__logolist",
+      "blocks": {
+        "amazon_card": {
+          "type": "logoListLogo",
+          "settings": {
+            "logo": "",
+            "logo_asset": "logo-amazon.png",
+            "background_asset": "as-seen-on-amazon-bg.png",
+            "buttonText": "BUY ON AMAZON",
+            "logoLink": "https://www.amazon.com/coolmomsprinkles"
+          }
+        },
+        "walmart_card": {
+          "type": "logoListLogo",
+          "settings": {
+            "logo": "",
+            "logo_asset": "logo-walmart.svg",
+            "background_asset": "as-seen-on-amazon-bg.png",
+            "buttonText": "BUY ON WALMART",
+            "logoLink": "https://www.walmart.com/search?q=Cool+Mom+Sprinkles"
+          }
+        }
+      },
+      "block_order": [
+        "amazon_card",
+        "walmart_card"
+      ],
+      "settings": {
+        "heading": "As seen on",
+        "backgroundColor": "#ffffff"
+      }
+    },
     "banner-real-ingredients": {
       "type": "hero-banner",
       "settings": {
@@ -341,6 +383,7 @@
     "three-easy-ways",
     "5a624c17-d0d9-40a3-abd5-ec409d5ed5ae",
     "recommended",
+    "as-seen-on",
     "banner-real-ingredients"
   ]
 }
